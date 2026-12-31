@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07202b"><title>Последний секрет уходящего года</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#061b24;color:#fff4d9;text-align:center;font-family:Georgia,'Times New Roman',serif}main{isolation:isolate;position:relative;overflow:hidden;min-height:100svh;background:radial-gradient(ellipse at 50% 95%,#397375,#103945 45%,#051623 96%);display:flex;flex-direction:column;align-items:center;padding: max(25px,5svh) 21px 0}
+canvas,svg{position:absolute;bottom:0;pointer-events:none;left:0;width:100%;height:100%;z-index:-1}svg{height:min(33svh,310px);z-index:-2}
+header,small,button,summary{font:600 11px/1.6 -apple-system,BlinkMacSystemFont,Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#f2ce91}
+header{letter-spacing:2.6px;font-size:10px}header b{display:block;font:normal italic 21px/1.4 Georgia,serif;text-transform:none;letter-spacing:.3px}
+#token{display:grid;place-items:center;width:68px;height:68px;border-radius:50%;border:1px solid #edcb89;outline:1px dashed #dca856;outline-offset:-6px;background:radial-gradient(circle at 30% 20%,#fff5bf,#db9e44 80%);box-shadow:0 0 42px #ffcf6754,inset 0 0 0 3px #8e5914;color:#49310c;font-size:34px;margin:clamp(20px,4svh,46px) auto 15px;animation:flip 1s ease-out}
+small{font-size:10px}h1{font-size:clamp(30px,5svh,46px);font-weight:400;line-height:1.04;letter-spacing:-.7px;margin:16px 0}article{width:min(100%,440px);padding-bottom:max(165px,27svh)}p{font-size:clamp(19px,2.7svh,24px);line-height:1.38;margin:14px auto;text-wrap:pretty}button{border:1px solid #f6d39c;background:#f8da9f;color:#163139;border-radius:30px;padding:14px 23px;cursor:pointer;margin-top:12px;letter-spacing:1.3px;font-size:12px}summary{cursor:pointer;list-style:none;padding:14px 0;letter-spacing:1px;text-transform:none;font-size:14px}summary::-webkit-details-marker{display:none}details p{font-style:italic;color:#ffe1ad;font-size:19px;margin:0}section{animation:rise .85s both}section p{animation:rise .9s .25s both}details{animation:rise .8s .65s both}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}}@keyframes flip{from{transform:rotateY(270deg) scale(.5);opacity:0}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<main><canvas></canvas>
+<svg viewBox="0 0 600 260" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg"><defs>
+<radialGradient id="light"><stop stop-color="#ffd779" stop-opacity=".7"/><stop offset="1" stop-color="#ffac46" stop-opacity="0"/></radialGradient>
+<g id="fir"><path fill="currentColor" d="M-3 0v-19h-28l16-19h-11l16-23h-9L0-108l18 47h-9l16 23h-10l16 19H3V0Z"/><path fill="#badadb" d="M0-108l-14 40 14-9 13 9ZM-8-56l-13 16 19-9 10 5-10-12ZM7-34l-11 9 12-3 17 7-11-12Z"/></g>
+</defs>
+<path fill="#47717b" d="M0 205V85l95 55L203 59l88 91 113-78 93 47L600 60v145Z"/>
+<path fill="#9abbbe" d="m140 106 63-47 57 59-57-36-14 18-3-13ZM354 107l50-35 47 24-37-8-7 9-9-11Z"/>
+<g id="forest"></g><path fill="#9bc5ce" d="M0 135Q120 129 310 174T600 120V260H0Z"/>
+<path fill="#deebe4" d="M0 216Q120 227 351 165T600 172V260H0Z"/>
+<g transform="translate(308 166)">
+<path fill="#432a26" d="M-54 0v-48l34-29 34 29H68V0Z"/><path fill="#763d29" d="M-53 0v-44l33-32 31 32V0Z"/>
+<path stroke="#522d28" stroke-width="10" d="M44-53V-87"/><path fill="#1c3740" d="M-20-79H47L79-40H10Z"/>
+<path fill="#fff6dc" d="M-65-38l45-47H49L80-45H16L-20-73l-40 40Z"/>
+<path fill="#ffd677" d="M-43-31h16v16h-16Zm26 0H0V0h-17ZM23-31h14v16H23Zm22 0h14v16H45Z"/>
+<path stroke="#763d29" stroke-width="2" d="M-35-31v16M30-31v16M52-31v16M-43-23h16M23-23h38"/>
+<ellipse cy="-20" rx="97" ry="64" fill="url(#light)"/><path fill="#ffdfa1" d="M-17 0Q-120 23 0 43T-40 100H80Q160 62 26 41T0 0Z"/>
+</g>
+<g color="#123642"><use href="#fir" transform="translate(184 193) scale(1.12)"/><use href="#fir" transform="translate(409 167) scale(.95)"/></g>
+<path fill="#6ba2b0" d="M0 172Q160 176 270 260H0ZM600 152Q413 188 375 260H600Z"/>
+<g color="#06232d"><use href="#fir" transform="translate(114 243) scale(2.2)"/><use href="#fir" transform="translate(205 258) scale(.88)"/><use href="#fir" transform="translate(479 230) scale(1.95)"/><use href="#fir" transform="translate(426 271) scale(1.1)"/></g>
+</svg>
+<header>Последний секрет<b>уходящего года</b></header><article><div id="token"></div><small></small><div id="story"></div></article></main>
+<script>
+async function start(){
+let i=0;const data=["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"],decode=s=>Uint8Array.from(atob(s),a=>a.charCodeAt(0));
+try{
+const enc=new TextEncoder(), base=await crypto.subtle.importKey('raw',enc.encode(location.hash.slice(1)),'PBKDF2',false,['deriveKey']),key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:enc.encode('winter-ny-v1'),iterations:300000,hash:'SHA-256'},base,{name:'AES-GCM',length:128},false,['decrypt']);
+let c;for(let item of data){i++;let d=decode(item);try{c=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:d.slice(0,12)},key,d.slice(12))));break}catch{}}
+if(!c)throw Error();const last=i===6?c.shift():null;
+token.textContent=i;document.querySelector('small').textContent='Монета '+i+' из 6';
+function show(open){
+ story.innerHTML='<section><h1>'+ (open&&i===1?'Первый след':c[0])+'</h1><p>'+(open?c.at(-2):i===1?c[1]:'Ещё одна монета нашлась!')+'</p>'+(open?'<details><summary>✧ &nbsp; Нужен намёк?</summary><p>'+c.at(-1)+'</p></details>':'<button>Открыть загадку &nbsp;✦</button>')+'</section>';
+ if(!open)document.querySelector('button').onclick=()=>show(true);
+ if(open&&i===6){let b=document.createElement('button');b.textContent='Подарок нашла!';story.append(b);b.onclick=()=>{story.innerHTML=last;token.textContent='♡';burst=100}}
+}
+show(i!==1);
+}catch{token.textContent='✦';story.innerHTML='<section><h1>С Новым годом!</h1><p>Чтобы открыть загадку, наведи камеру на QR-код золотой монеты.</p></section>'}}
+start();onhashchange=()=>location.reload();
+const forest=document.querySelector('#forest');for(let j=0;j<52;j++)forest.insertAdjacentHTML('beforeend','<use href="#fir" color="#224c56" transform="translate('+j*12+' '+(147+25*Math.sin(j/15))+') scale('+(0.22+Math.random()*.55)+')"/>');
+let a=document.querySelector('canvas'),x=a.getContext('2d'),w,h,burst=0;function size(){w=a.width=a.offsetWidth;h=a.height=a.offsetHeight}size();new ResizeObserver(size).observe(a);
+let flakes=Array.from({length:135},()=>[Math.random(),Math.random(),Math.random()]);function snow(t){x.clearRect(0,0,w,h);for(let [u,v,s] of flakes){let X=u*w+8*Math.sin(t/2000+v*80),Y=(v*h+t*(.006+s*.02))%h;x.fillStyle=burst?'#ffcd64':'white';x.globalAlpha=(.25+s*.65)*(X>w/2-195&&X<w/2+195&&Y<h*.72?.23:1);x.beginPath();x.arc(X,Y,(burst?3:1.45)*s+.45,0,7);x.fill()}if(burst)burst--;if(!matchMedia('(prefers-reduced-motion: reduce)').matches)requestAnimationFrame(snow)}snow(0)
+</script></html>
